@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Smart Digital NOC demo (H2)",
+      "type": "shell",
+      "command": "mvn spring-boot:run",
+      "options": {
+        "env": {
+          "SPRING_PROFILES_ACTIVE": "h2",
+          "PORT": "4174"
+        }
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "smart-digital-noc",
+        "pattern": {
+          "regexp": ".*"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*",
+          "endsPattern": "Tomcat started on port 4174"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}

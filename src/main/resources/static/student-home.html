@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#17142f">
+  <title>Student Dashboard | Smart Digital NOC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css"><script src="student-home.js" defer></script>
+</head>
+<body class="dashboard-page">
+  <aside class="sidebar" id="sidebar">
+    <a class="side-brand" href="index.html"><svg viewBox="0 0 48 42" aria-hidden="true"><path d="M2 14 24 3l22 11-22 11L2 14Z"/><path d="M10 19v10c9 6 19 6 28 0V19L24 28 10 19Z"/><path d="M44 15v12"/></svg><b>Smart Digital NOC</b><span>Student Portal</span></a>
+    <nav class="side-nav" aria-label="Student navigation">
+      <a class="nav-link active" href="student-home.html" data-view="dashboard"><i>▦</i>Dashboard</a>
+      <a class="nav-link" href="student-application.html"><i>➤</i>Apply for NOC</a>
+      <a class="nav-link" href="#applications" data-view="applications"><i>▤</i>My Applications</a>
+      <a class="nav-link" href="#certificates" data-view="certificates"><i>♙</i>My Certificates</a>
+      <a class="nav-link" href="#profile" data-view="profile"><i>♙</i>Profile</a>
+    </nav>
+    <button class="nav-link logout-link" id="logout-button" type="button"><i>⇥</i>Logout</button>
+  </aside>
+  <main class="dashboard-main">
+    <header class="topbar"><button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button><div class="welcome"><h1>Welcome, <span id="student-name">Student</span>! <span class="wave-hand">👋</span></h1><p id="student-meta">Student · Smart Digital NOC</p></div><label class="search-box"><span>⌕</span><input id="application-search" type="search" placeholder="Search applications, NOCs..." aria-label="Search applications"></label><button class="user-chip" id="profile-shortcut" type="button"><span class="user-avatar">S</span><b id="top-name">Student</b><i></i></button></header>
+    <section class="dashboard-content" id="dashboard-view">
+      <div class="stats-grid">
+        <article class="stat-card stat-blue"><span class="stat-icon">▤</span><div><h2>Total Applications</h2><strong id="total-count">0</strong></div><p>Across all semesters</p></article>
+        <article class="stat-card stat-green"><span class="stat-icon">✓</span><div><h2>Approved NOCs</h2><strong id="approved-count">0</strong></div><p>Digitally signed &amp; verified</p></article>
+        <article class="stat-card stat-orange"><span class="stat-icon">◷</span><div><h2>Pending Requests</h2><strong id="pending-count">0</strong></div><p>Awaiting department sign-off</p></article>
+      </div>
+      <section class="applications-panel" id="applications">
+        <div class="panel-heading"><h2 id="table-title">Your Recent Applications</h2><div><button class="text-action" id="view-all">View All <span>→</span></button><a class="outline-action" href="student-application.html"><span>＋</span> Apply for New NOC</a></div></div>
+        <div class="table-scroll"><table><thead><tr><th>Application ID</th><th>Purpose</th><th>Applied On</th><th>Status</th><th class="action-column">Action</th></tr></thead><tbody id="application-rows"></tbody></table></div>
+        <div class="empty-state" id="empty-state" hidden><span>▤</span><b>No applications yet</b><p>Start by submitting a new NOC request.</p><a class="primary-action" href="student-application.html">Apply for NOC</a></div>
+      </section>
+    </section>
+    <section class="profile-panel" id="profile-view" hidden><div class="panel-heading"><h2>Student Profile</h2></div><div class="profile-details"><div class="profile-avatar" id="profile-avatar">S</div><div><h3 id="profile-name">Student</h3><p id="profile-email"></p><p id="profile-course"></p></div></div><a class="outline-action" href="student-home.html">Back to Dashboard</a></section>
+  </main>
+  <dialog class="status-dialog" id="status-dialog"><button class="dialog-close" id="close-dialog" aria-label="Close">×</button><span class="dialog-kicker">APPLICATION TRACKING</span><h2 id="dialog-id">NOC Application</h2><p id="dialog-purpose"></p><div class="tracking-steps" id="tracking-steps"></div><p class="dialog-dates" id="dialog-dates"></p></dialog>
+</body></html>

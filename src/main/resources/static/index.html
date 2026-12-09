@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1024" />
+    <meta name="description" content="A paperless, secure, and verifiable No Objection Certificate platform for students and faculty." />
+    <title>Smart Digital NOC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Smart Digital NOC home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M2 11.2 16 4l14 7.2L16 18.5 2 11.2Z"/><path d="M8.1 15v7.1c4.8 3.7 11 3.7 15.8 0V15L16 19.1 8.1 15Z"/><path d="M29 12v8"/></svg></span>
+        <span>Smart Digital NOC</span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="verify-noc.html">Verify NOC</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-small button-primary" href="#get-started">Get Started <span aria-hidden="true">→</span></a>
+      </div>
+    </header>
+
+    <main id="home" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <section class="hero-copy" aria-labelledby="hero-title">
+        <div class="eyebrow"><span class="eyebrow-icon" aria-hidden="true">♡</span> Digital <i>·</i> Secure <i>·</i> Verifiable</div>
+        <h1 id="hero-title">Smart Digital<br /><span>NOC System</span></h1>
+        <p class="hero-description">A paperless, secure, and verifiable No Objection Certificate (NOC) platform for students and faculty.</p>
+        <ul class="features" aria-label="Platform features">
+          <li><span class="feature-icon bolt" aria-hidden="true">ϟ</span>Apply Online</li>
+          <li><span class="feature-icon shield-small" aria-hidden="true">♢</span>Approve Digitally</li>
+          <li><span class="feature-icon search-small" aria-hidden="true">⌕</span>QR Verification</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="button button-primary" href="student.html"><span class="role-icon" aria-hidden="true">♙</span>I am a Student <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="faculty.html"><span class="role-icon" aria-hidden="true">♙</span>I am a Faculty <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+      <div class="hero-art" aria-label="Digital NOC certificate with a graduation cap, QR code, and verification shield" role="img">
+        <img src="assets/noc-illustration.svg" alt="" />
+      </div>
+    </main>
+  </body>
+</html>

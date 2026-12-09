@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1024">
+  <meta name="description" content="Verify a Smart Digital NOC certificate against college records."><title>Verify a NOC | Smart Digital NOC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="verify-noc.css"><script src="verify-noc.js" defer></script>
+</head>
+<body class="verify-page">
+  <header class="verify-header"><a class="verify-brand" href="index.html"><span class="verify-logo" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.3-4.7 11.8-11 14-6.3-2.2-11-6.7-11-14V7l11-4Z"/><path d="m11 15 3.3 3.3L21 12"/></svg></span><span><b>Smart Digital NOC</b><small>City Engineering College, Bengaluru</small></span></a><a class="verify-nav" href="verify-noc.html">Verify NOC</a></header>
+  <section class="verify-hero"><div class="verify-grid" aria-hidden="true"></div><span class="verify-badge">Public verification, no login needed</span><h1>Verify a NOC</h1><p>Scan the QR on the certificate, or enter its NOC ID below. We check it<br class="desktop-break"> live against college records.</p></section>
+  <main class="verify-main"><form class="verify-form" id="verify-form"><label for="noc-id">NOC ID</label><div class="verify-controls"><input id="noc-id" name="nocId" type="text" autocomplete="off" placeholder="Enter the NOC ID from the certificate" required><button class="verify-button" type="submit"><span aria-hidden="true">⌕</span> Verify</button></div></form>
+  <section class="verification-result" id="verification-result" aria-live="polite" hidden></section></main>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d1128" />
+    <title>Student Portal | Smart Digital NOC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="auth.css" />
+    <script src="student-auth.js" defer></script>
+  </head>
+  <body class="auth-page">
+    <div class="auth-grid" aria-hidden="true"></div>
+    <div class="ambient ambient-left" aria-hidden="true"></div>
+    <div class="ambient ambient-bottom" aria-hidden="true"></div>
+    <div class="background-dots" aria-hidden="true"></div>
+    <div class="wave wave-one" aria-hidden="true"></div>
+    <div class="wave wave-two" aria-hidden="true"></div>
+
+    <header class="auth-header">
+      <a class="back-home" href="index.html"><span aria-hidden="true">←</span> Back to Home</a>
+      <a class="auth-brand" href="index.html" aria-label="Smart Digital NOC home">
+        <svg class="auth-brand-cap" viewBox="0 0 40 36" aria-hidden="true"><path d="M2 12 20 3l18 9-18 9L2 12Z"/><path d="M9 17v8c7 5 15 5 22 0v-8l-11 6L9 17Z"/><path d="M37 13v11"/></svg>
+        <span>Smart Digital NOC</span>
+      </a>
+      <span class="auth-tagline">Apply. Approve. Verify.</span>
+    </header>
+
+    <main class="auth-main">
+      <section class="auth-card" aria-labelledby="portal-title">
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 72 72"><defs><linearGradient id="avatarBg" x1="12" y1="8" x2="62" y2="68"><stop stop-color="#edf0ff"/><stop offset="1" stop-color="#cfd6ff"/></linearGradient><linearGradient id="avatarShirt" x1="21" y1="43" x2="54" y2="68"><stop stop-color="#55d7ff"/><stop offset="1" stop-color="#7651ed"/></linearGradient></defs><circle cx="36" cy="36" r="36" fill="url(#avatarBg)"/><path d="M15 67c2-13 10-20 21-20s19 7 21 20" fill="url(#avatarShirt)"/><path d="M24 29c0-11 5-18 13-18 9 0 13 7 13 18 0 9-6 16-13 16s-13-7-13-16Z" fill="#4f5ab6"/><path d="M26 29c0-10 4-15 11-15 8 0 11 6 11 15 0 7-4 12-11 12-6 0-11-5-11-12Z" fill="#9ec5ff"/><path d="M24 26c1-10 6-16 14-15 5 1 8 4 10 9-5-3-10-5-16-3l-8 9Z" fill="#474e9f"/></svg>
+        </div>
+        <h1 id="portal-title">Student Portal</h1>
+        <p class="card-subtitle" id="card-subtitle">Sign in to continue</p>
+
+        <div class="auth-tabs" role="tablist" aria-label="Student account access">
+          <button class="auth-tab is-active" id="signin-tab" role="tab" aria-selected="true" aria-controls="auth-form" type="button">Sign In</button>
+          <button class="auth-tab" id="signup-tab" role="tab" aria-selected="false" aria-controls="auth-form" type="button">Sign Up</button>
+        </div>
+
+        <form id="auth-form" class="auth-form" novalidate>
+          <label class="field" id="name-field" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.6-3.6 3-5.5 7-5.5s6.4 1.9 7 5.5"/></svg>
+            <input id="student-name" name="name" autocomplete="name" placeholder="Full Name" />
+          </label>
+          <label class="field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+            <input id="student-email" name="email" type="email" autocomplete="email" placeholder="Email ID" required />
+          </label>
+          <label class="field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>
+            <input id="student-password" name="password" type="password" autocomplete="current-password" placeholder="Password" required />
+            <button class="show-password" type="button" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+          </label>
+          <label class="field" id="confirm-field" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>
+            <input id="student-confirm" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Confirm Password" />
+          </label>
+
+          <div class="form-options" id="signin-options">
+            <label class="remember"><input type="checkbox" id="remember-me" /> <span>Remember Me</span></label>
+            <button class="text-button" id="forgot-password" type="button">Forgot Password?</button>
+          </div>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+          <button class="submit-button" id="submit-button" type="submit">Sign In</button>
+        </form>
+
+        <div class="divider" id="auth-divider"><span></span><i>or</i><span></span></div>
+        <p class="switch-prompt" id="switch-prompt">Don't have an account? <button class="text-button" id="switch-mode" type="button">Sign Up</button></p>
+      </section>
+      <img class="student-art" src="assets/student-books.svg" alt="A glowing graduation cap resting on a stack of books" />
+    </main>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d1128" />
+    <title>Faculty Portal | Smart Digital NOC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="auth.css" />
+    <script src="faculty-auth.js" defer></script>
+  </head>
+  <body class="auth-page faculty-page">
+    <div class="auth-grid" aria-hidden="true"></div>
+    <div class="ambient ambient-left" aria-hidden="true"></div>
+    <div class="ambient ambient-bottom" aria-hidden="true"></div>
+    <div class="background-dots" aria-hidden="true"></div>
+    <div class="wave wave-one" aria-hidden="true"></div>
+    <div class="wave wave-two" aria-hidden="true"></div>
+
+    <header class="auth-header">
+      <a class="back-home" href="index.html"><span aria-hidden="true">←</span> Back to Home</a>
+      <a class="auth-brand" href="index.html" aria-label="Smart Digital NOC home">
+        <svg class="auth-brand-cap" viewBox="0 0 40 36" aria-hidden="true"><path d="M2 12 20 3l18 9-18 9L2 12Z"/><path d="M9 17v8c7 5 15 5 22 0v-8l-11 6L9 17Z"/><path d="M37 13v11"/></svg>
+        <span>Smart Digital NOC</span>
+      </a>
+      <span class="auth-tagline">Apply. Approve. Verify.</span>
+    </header>
+
+    <main class="auth-main">
+      <section class="auth-card faculty-card" aria-labelledby="portal-title">
+        <div class="avatar faculty-avatar" aria-hidden="true">
+          <svg viewBox="0 0 72 72"><defs><linearGradient id="paperBg" x1="8" y1="4" x2="63" y2="68"><stop stop-color="#eff1ff"/><stop offset="1" stop-color="#cbd5ff"/></linearGradient><linearGradient id="paperSheet" x1="21" y1="11" x2="51" y2="61"><stop stop-color="#fff"/><stop offset="1" stop-color="#e5eaff"/></linearGradient></defs><circle cx="36" cy="36" r="36" fill="url(#paperBg)"/><path d="M19 12h24l10 10v37H19V12Z" fill="url(#paperSheet)" stroke="#7474c8" stroke-width="2" stroke-linejoin="round"/><path d="M43 12v11h10" fill="#c9d7ff" stroke="#7474c8" stroke-width="2" stroke-linejoin="round"/><text x="24" y="33" fill="#403894" font-family="Arial,sans-serif" font-size="10" font-weight="700">NOC</text><path d="M24 39h23m-23 6h20m-20 6h12" stroke="#939bc7" stroke-width="2.5" stroke-linecap="round"/><circle cx="47" cy="53" r="8" fill="#398ff0" stroke="#d7fbff" stroke-width="2"/><path d="m43.5 53 2.3 2.3 4.5-5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h1 id="portal-title">Faculty Portal</h1>
+        <p class="card-subtitle">Sign in to review &amp; approve requests</p>
+
+        <form id="faculty-form" class="auth-form faculty-form" novalidate>
+          <label class="field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+            <input id="faculty-email" name="email" type="email" autocomplete="username" value="faculty@university.edu" placeholder="Faculty Email ID" required />
+          </label>
+          <label class="field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>
+            <input id="faculty-password" name="password" type="password" autocomplete="current-password" value="password123" placeholder="Password" required />
+            <button class="show-password" type="button" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+          </label>
+          <div class="form-options">
+            <label class="remember"><input type="checkbox" id="remember-me" /> <span>Remember Me</span></label>
+            <button class="text-button" id="forgot-password" type="button">Forgot Password?</button>
+          </div>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+          <button class="submit-button" id="submit-button" type="submit">Sign In as Faculty</button>
+        </form>
+
+        <div class="demo-credentials"><span class="info-icon" aria-hidden="true">i</span><div><strong>Demo Credentials:</strong><p>Email: faculty@university.edu <span aria-hidden="true">|</span> Password: password123</p></div></div>
+      </section>
+      <img class="student-art faculty-art" src="assets/faculty-illustration.svg" alt="A stack of NOC papers with a verified certificate" />
+    </main>
+  </body>
+</html>

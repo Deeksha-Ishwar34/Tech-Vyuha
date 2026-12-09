@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 470" fill="none">
+ <defs>
+  <linearGradient id="sheet" x1="109" y1="290" x2="338" y2="397" gradientUnits="userSpaceOnUse"><stop stop-color="#F8FDFF"/><stop offset=".58" stop-color="#DDEBFF"/><stop offset="1" stop-color="#A995F5"/></linearGradient>
+  <linearGradient id="certificate" x1="149" y1="79" x2="329" y2="369" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".62" stop-color="#F5F7FF"/><stop offset="1" stop-color="#D9E1FF"/></linearGradient>
+  <linearGradient id="edge" x1="119" y1="80" x2="353" y2="374" gradientUnits="userSpaceOnUse"><stop stop-color="#D5C3FF"/><stop offset=".5" stop-color="#9AA8FF"/><stop offset="1" stop-color="#5B58DB"/></linearGradient>
+  <linearGradient id="seal" x1="289" y1="305" x2="366" y2="397" gradientUnits="userSpaceOnUse"><stop stop-color="#74F1FF"/><stop offset=".5" stop-color="#438FF3"/><stop offset="1" stop-color="#433BCC"/></linearGradient>
+  <linearGradient id="orbit" x1="36" y1="199" x2="387" y2="312" gradientUnits="userSpaceOnUse"><stop stop-color="#53E5FF"/><stop offset=".55" stop-color="#BD79FF"/><stop offset="1" stop-color="#7568FF"/></linearGradient>
+  <filter id="glow" x="-45%" y="-45%" width="190%" height="190%"><feGaussianBlur stdDeviation="10" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <ellipse cx="218" cy="418" rx="143" ry="19" fill="#080D2A" opacity=".55"/>
+ <ellipse cx="218" cy="411" rx="113" ry="14" fill="#8956FF" opacity=".3" filter="url(#glow)"/>
+ <path d="M42 255c-12-38 32-72 92-73m188 4c54 12 86 41 70 69-18 31-85 55-147 52" stroke="url(#orbit)" stroke-width="3" opacity=".82" filter="url(#glow)"/>
+ <path d="M62 314c-19-24-13-44 5-59m284-22c24 5 42 16 47 31" stroke="#78EFFF" stroke-width="2" opacity=".62"/>
+
+ <!-- layered paperwork -->
+ <g transform="rotate(-8 211 321)">
+  <rect x="91" y="244" width="233" height="140" rx="13" fill="#6F61DB" opacity=".45" filter="url(#glow)"/>
+  <path d="m91 255 207-43 44 25-210 48-41-30Z" fill="#F5FAFF" stroke="#B6CBFF" stroke-width="3"/>
+  <path d="m91 255 1 27 41 31v-28l-42-30Z" fill="#D9E6FF" stroke="#AFC9FF" stroke-width="2"/>
+  <path d="m133 285 210-48v27l-210 49v-28Z" fill="url(#sheet)" stroke="#9A8BEB" stroke-width="2"/>
+  <path d="m101 264 29 20m-28-9 29 21m17-16 178-42" stroke="#A6B5DA" stroke-width="2" opacity=".7"/>
+ </g>
+ <g transform="rotate(7 218 345)">
+  <path d="m84 318 211-45 54 24-214 53-51-32Z" fill="#F8FCFF" stroke="#C8D6FF" stroke-width="2"/>
+  <path d="m84 318 1 25 50 33v-27l-51-31Z" fill="#E4EBFF" stroke="#B9C7F5" stroke-width="2"/>
+  <path d="m135 349 214-52v26l-214 53v-27Z" fill="url(#sheet)" stroke="#A18BEA" stroke-width="2"/>
+  <path d="m94 328 36 24m-35-13 36 24m11-16 193-47" stroke="#A6B5DA" stroke-width="2" opacity=".65"/>
+ </g>
+
+ <!-- signed NOC certificate -->
+ <g transform="rotate(5 239 217)">
+  <rect x="120" y="73" width="229" height="301" rx="18" fill="#6756E5" opacity=".28" filter="url(#glow)"/>
+  <rect x="122" y="70" width="225" height="300" rx="16" fill="url(#certificate)" stroke="url(#edge)" stroke-width="5"/>
+  <rect x="132" y="80" width="205" height="281" rx="11" stroke="#C8CEEF" stroke-width="1.5"/>
+  <path d="M148 99h164" stroke="#DAE1F5" stroke-width="2"/>
+  <circle cx="161" cy="120" r="12" fill="#7B57DB" opacity=".15"/><path d="m155 120 4 4 8-9" stroke="#7752D4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="239" y="139" text-anchor="middle" fill="#433B91" font-family="Arial,sans-serif" font-size="29" font-weight="800" letter-spacing="1.5">NOC</text>
+  <text x="239" y="158" text-anchor="middle" fill="#71799D" font-family="Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="1.1">NO OBJECTION CERTIFICATE</text>
+  <path d="M153 179h158m-158 11h141m-141 11h151" stroke="#A9B1D6" stroke-width="5" stroke-linecap="round"/>
+  <path d="m153 222 5 5 9-10m11 5h129" stroke="#56BFD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m153 242 5 5 9-10m11 5h115" stroke="#56BFD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m153 262 5 5 9-10m11 5h124" stroke="#56BFD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- QR mark -->
+  <g transform="translate(155 285)" fill="#1D2448"><path d="M0 0h29v29H0zm4 4v21h21V4zM8 8h13v13H8zM76 0h29v29H76zm4 4v21h21V4zM84 8h13v13H84zM0 76h29v29H0zm4 4v21h21V80zM8 84h13v13H8z"/><path d="M37 0h7v7h-7zM52 0h15v6H52zM38 14h11v8H38zM55 13h7v14h-7zM38 34h7v12h-7zM51 34h17v7H51zM75 37h8v8h-8zM91 35h12v8H91zM37 54h13v7H37zM57 49h8v16h-8zM77 56h11v7H77zM94 52h9v15h-9zM36 76h8v8h-8zM50 76h17v7H50zM39 91h14v8H39zM58 88h8v17h-8zM75 78h8v13h-8zM90 78h14v7H90zM79 98h8v7h-8zM94 92h10v13H94z"/></g>
+  <path d="M276 333c10-10 15 2 24-4 5-4 8-12 13-11 5 1-1 13-2 16 5-4 11-10 15-7" stroke="#51438F" stroke-width="2.5" stroke-linecap="round"/>
+ </g>
+
+ <!-- verification seal -->
+ <path d="m291 301 42-14 42 19-3 41c-2 28-20 49-39 60-21-11-39-32-41-60l-3-33 2-13Z" fill="url(#seal)" stroke="#B6F7FF" stroke-width="4" filter="url(#glow)"/>
+ <path d="m308 341 15 15 31-34" stroke="#F7FFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="m53 160 5 12 12 5-12 5-5 12-5-12-12-5 12-5 5-12Z" fill="#7CEBFF"/>
+ <path d="m366 129 5 12 12 5-12 5-5 12-5-12-12-5 12-5 5-12Z" fill="#D092FF"/>
+ <path d="m75 213 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#C08AFF"/><circle cx="375" cy="241" r="5" fill="#7DEEFF"/><circle cx="79" cy="366" r="4" fill="#BE8AFF"/>
+</svg>

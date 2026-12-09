@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" fill="none">
+ <defs>
+  <linearGradient id="bookTop" x1="80" y1="178" x2="362" y2="223" gradientUnits="userSpaceOnUse"><stop stop-color="#BAF8FF"/><stop offset=".48" stop-color="#EDF4FF"/><stop offset="1" stop-color="#A18AFF"/></linearGradient>
+  <linearGradient id="bookSide" x1="95" y1="212" x2="355" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#B6F8FF"/><stop offset=".55" stop-color="#9E9AFF"/><stop offset="1" stop-color="#7D48D1"/></linearGradient>
+  <linearGradient id="bookPages" x1="100" y1="222" x2="346" y2="254" gradientUnits="userSpaceOnUse"><stop stop-color="#FCFFFF"/><stop offset=".58" stop-color="#DDE8FF"/><stop offset="1" stop-color="#B9C4F6"/></linearGradient>
+  <linearGradient id="cap" x1="98" y1="84" x2="346" y2="169" gradientUnits="userSpaceOnUse"><stop stop-color="#7DEFFF"/><stop offset=".4" stop-color="#858DFF"/><stop offset="1" stop-color="#8D4DE9"/></linearGradient>
+  <linearGradient id="capBase" x1="142" y1="143" x2="305" y2="214" gradientUnits="userSpaceOnUse"><stop stop-color="#3437A0"/><stop offset=".5" stop-color="#5145C5"/><stop offset="1" stop-color="#272363"/></linearGradient>
+  <filter id="glow" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <ellipse cx="224" cy="300" rx="174" ry="30" fill="#090D2C" opacity=".5"/><ellipse cx="221" cy="292" rx="156" ry="22" fill="#6E49D7" opacity=".25" filter="url(#glow)"/>
+ <!-- floating orbital stroke -->
+ <path d="M75 203c-34-44 9-75 73-68m168-4c57 1 100 25 89 56-11 31-87 63-156 65" stroke="#62E8FF" stroke-width="3" opacity=".75" filter="url(#glow)"/>
+ <!-- lower book -->
+ <path d="m72 236 210-52 96 37-209 61-97-33Z" fill="url(#bookTop)" stroke="#B9F9FF" stroke-width="2"/>
+ <path d="m72 236 1 31 96 35v-30l-97-36Z" fill="url(#bookPages)" stroke="#A3EFFF" stroke-width="2"/>
+ <path d="m169 272 209-61v28l-209 63v-30Z" fill="url(#bookSide)" stroke="#B69CFF" stroke-width="2"/>
+ <path d="m81 249 82 30m-81-21 81 29m8-14 195-56" stroke="#B5C8ED" stroke-width="2" opacity=".7"/>
+ <!-- upper book -->
+ <path d="m93 197 199-54 91 34-207 60-83-40Z" fill="url(#bookTop)" stroke="#C5F7FF" stroke-width="2"/>
+ <path d="m93 197 1 27 82 39v-26l-83-40Z" fill="#E7EEFF" stroke="#B2EEFF" stroke-width="2"/>
+ <path d="m176 237 207-60v26l-207 60v-26Z" fill="url(#bookSide)" stroke="#B29BFF" stroke-width="2"/>
+ <path d="m103 208 68 33m-67-22 68 33m13-15 190-54" stroke="#B5C8ED" stroke-width="2" opacity=".75"/>
+ <!-- cap -->
+ <path d="M157 143c20 13 102 14 133-1 9 13 9 34 0 48-18 26-100 31-130 8-16-12-16-41-3-55Z" fill="url(#capBase)" stroke="#7D8DFF" stroke-width="3"/>
+ <path d="m87 115 128-57c7-3 15-4 23-2l126 42c9 3 9 10 0 14l-126 56c-8 4-16 4-24 1L89 130c-9-3-10-11-2-15Z" fill="url(#cap)" stroke="#A9EFFF" stroke-width="3"/>
+ <path d="m108 116 110 41c8 3 15 3 22 0l113-52" stroke="#D8FBFF" stroke-opacity=".75" stroke-width="3"/>
+ <path d="m340 102 8 68" stroke="#E3C1FF" stroke-width="4"/><path d="M347 166c-12 7-10 20 0 26 11-7 13-19 0-26Z" fill="#D49AFF" stroke="#FFD4FF" stroke-width="2"/>
+ <!-- glints -->
+ <path d="m62 151 5 12 12 5-12 5-5 12-5-12-12-5 12-5 5-12Z" fill="#8DEBFF" opacity=".9"/><path d="m375 64 5 12 12 5-12 5-5 12-5-12-12-5 12-5 5-12Z" fill="#D5A5FF" opacity=".9"/><path d="m388 113 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#BE8BFF"/><circle cx="82" cy="285" r="5" fill="#76EDFF"/><circle cx="394" cy="206" r="5" fill="#C585FF"/>
+</svg>
